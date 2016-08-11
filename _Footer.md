@@ -1,1 +1,0 @@
-[homesick?](https://github.com/matfish2/vue-formular/wiki)
